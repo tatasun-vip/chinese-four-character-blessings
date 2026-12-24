@@ -42,6 +42,9 @@ Free for non-commercial use under [CC BY-NC 4.0](LICENSE), with attribution link
 
 - **[chinese-blessing-seals](https://github.com/tatasun-vip/chinese-blessing-seals)** — the 124 seals as an illustrated dataset
 - **[FORÊ — 124 Runes, One Blessing](https://forerui.com)** — hand-drawn blessing cards, instant digital download
+- **[Free printable library](https://blessing.forerui.com/printable/)** — all 124 seals as print-ready cards, no sign-up
+- **[Character guide](https://blessing.forerui.com/guide/blessing-characters/)** — 24 of these characters explained one by one
+- **[Guides for cards](https://blessing.forerui.com/guide/)** — wedding, birthday, housewarming, red envelopes, gift taboos
 
 *These are cultural phrases and works of art — wishes, not predictions. 吉語是文化與藝術，是祝願，不是預言。*
 
