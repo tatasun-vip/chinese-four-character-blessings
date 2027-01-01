@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Chinese Four-Character Blessings · 四字吉语词典"
+type: dataset
+version: 1.0.0
+date-released: 2026-12-28
+license: CC-BY-NC-4.0
+authors:
+  - name: "FORÊ"
+    website: "https://forerui.com"
+repository-code: "https://github.com/tatasun-vip/chinese-four-character-blessings"
+url: "https://github.com/tatasun-vip/chinese-four-character-blessings/blob/main/data/idioms.json"
+abstract: "An open bilingual dictionary of 124 traditional Chinese four-character blessings (四字吉语), with English translations, categories, and usage notes."
+keywords:
+  - Chinese culture
+  - four-character idioms
+  - bilingual dataset
+  - seal art
