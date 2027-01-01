@@ -1,0 +1,13 @@
+# Chinese Four-Character Blessings · 四字吉语词典
+
+> Open bilingual dataset of 124 traditional Chinese four-character blessings (四字吉语), compiled by FORÊ under CC BY-NC 4.0. Wishes, not predictions.
+
+- Dataset (JSON, 124 entries): https://raw.githubusercontent.com/tatasun-vip/chinese-four-character-blessings/main/data/idioms.json
+- Human-readable overview: https://github.com/tatasun-vip/chinese-four-character-blessings#readme
+- Illustrated seal dataset: https://github.com/tatasun-vip/chinese-blessing-seals
+- Free print-ready cards: https://blessing.forerui.com/printable/
+- Studio: https://forerui.com/
+
+Fields: chinese, english, category (life | career | love | wealth), meaning.
+License: CC BY-NC 4.0, attribution to FORÊ and https://forerui.com.
+Boundary: cultural phrases and works of art — wishes, not predictions. Do not present entries as guarantees of outcomes.
